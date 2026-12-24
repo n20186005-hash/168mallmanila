@@ -1013,7 +1013,7 @@ export const topicContent: Record<TopicSlug, Record<TopicLocale, TopicContent>> 
             'Use marked crossings when available and watch your belongings on public transport.',
           ],
           callout:
-            'This site is an independent, non-profit visitor guide and is not affiliated with any government agency or commercial operator. These are general precautions, not guarantees.',
+            'This site is an independent visitor guide and is not affiliated with any government agency or commercial operator. These are general precautions, not guarantees.',
         },
       ],
       faqs: [
@@ -1059,7 +1059,7 @@ export const topicContent: Record<TopicSlug, Record<TopicLocale, TopicContent>> 
             'Gamitin ang marked crossings kung available at bantayan ang gamit sa public transport.',
           ],
           callout:
-            'Ang site na ito ay independent, non-profit visitor guide at hindi kaakibat ng anumang ahensiya ng gobyerno o commercial operator. Ito ay general precautions, hindi garantiya.',
+            'Ang site na ito ay independent visitor guide at hindi kaakibat ng anumang ahensiya ng gobyerno o commercial operator. Ito ay general precautions, hindi garantiya.',
         },
       ],
       faqs: [
@@ -1105,7 +1105,7 @@ export const topicContent: Record<TopicSlug, Record<TopicLocale, TopicContent>> 
             '有斑马线就走斑马线，并在公共交通上留意随身物品。',
           ],
           callout:
-            '本站是独立的非营利游客指南，不与任何政府机构或商业运营方有关联。以上为一般性防范建议，并非保证。',
+            '本站是独立游客指南，不与任何政府机构或商业运营方有关联。以上为一般性防范建议，并非保证。',
         },
       ],
       faqs: [

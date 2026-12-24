@@ -268,7 +268,7 @@ export const content: Record<Locale, any> = {
         ['Retention and contact','We do not keep a contact-form database. Analytics retention follows the configured Google Analytics settings; your local consent choice stays in your browser until you clear it or change settings.'],
       ],
       termsSections:[
-        ['Use of content','This site is an independent, non-profit visitor information guide. It is not the official site of 168 Shopping Mall, the City Government of Manila, the Department of Tourism or any operator. Information is for general trip planning only.'],
+        ['Use of content','This site is an independent visitor information guide. It is not the official site of 168 Shopping Mall, the City Government of Manila, the Department of Tourism or any operator. Information is for general trip planning only.'],
         ['Accuracy','We aim to cross-check information, but hours, tenants, prices, parking, transport and conditions can change without notice. Verify important details through official channels before travel.'],
         ['Intellectual property','The original layout, copy and guide design are protected by applicable copyright. Photos remain the property of their photographers and are used under the listed Creative Commons licences and attribution. Google Maps data is governed by Google terms.'],
         ['Limitation of liability','The guide is provided “as is” without warranty. To the extent permitted by law, we are not liable for losses, delays, costs or decisions made solely from this information.'],
@@ -282,7 +282,7 @@ export const content: Record<Locale, any> = {
       ],
       save:'Save preferences',reject:'Necessary only',analytics:'Allow analytics',prefs:'Allow preferences',close:'Close'
     },
-    footerDisclaimer:'This website is an independent, non-profit visitor information guide and is not affiliated with or administered by any government agency, official organisation or commercial operator.',
+    footerDisclaimer:'This website is an independent visitor information guide and is not affiliated with or administered by any government agency, official organisation or commercial operator.',
     footerSources:'Destination information is checked against public information from the City Government of Manila, Department of Tourism, Culture and Arts of Manila (DTCAM), Department of Tourism – Philippines, and official mall sources; lists contain no paid commercial recommendations.',
     footerImages:'Image rights: all displayed photographs remain the property of their photographers. Timothy Albano / Wikimedia Commons (CC BY 3.0) and SwarmCheng / Wikimedia Commons (CC BY-SA 4.0); local copies were resized for the web.',
     copyright:'© 2026 168 Shopping Mall Visitor Guide. All rights reserved in the original guide content.'
@@ -374,7 +374,7 @@ export const content: Record<Locale, any> = {
         ['数据保留与联系','本站不设联系表单数据库。分析数据保留遵循 Google Analytics 的站点配置；Cookie 同意选择保存在你的浏览器中，直到你清除数据或再次修改设置。'],
       ],
       termsSections:[
-        ['内容使用','本网站是独立、非营利游客信息指南，并非 168 Shopping Mall、马尼拉市政府、菲律宾旅游部或任何运营方的官方网站。内容仅用于一般行程规划。'],
+        ['内容使用','本网站是独立游客信息指南，并非 168 Shopping Mall、马尼拉市政府、菲律宾旅游部或任何运营方的官方网站。内容仅用于一般行程规划。'],
         ['信息准确性','我们尽力交叉核对资料，但营业时间、租户、价格、停车、交通与现场条件均可能临时变化。重要信息请在出发前通过官方渠道复核。'],
         ['知识产权','本站原创版式、文字与指南设计受适用版权保护。图片版权归原摄影者所有，并按列明的 Creative Commons 许可及署名使用；Google Maps 数据受 Google 服务条款约束。'],
         ['责任限制','本站按“现状”提供，不作任何保证。在法律允许范围内，我们不对仅依据本站信息作出决定而产生的损失、延误或费用承担责任。'],
@@ -388,7 +388,7 @@ export const content: Record<Locale, any> = {
       ],
       save:'保存偏好设置',reject:'仅保留必要项',analytics:'允许分析型 Cookie',prefs:'允许偏好项',close:'关闭'
     },
-    footerDisclaimer:'本网站为独立、非营利游客信息指南项目，与任何政府机构、官方组织或商业运营方均无隶属或官方合作关系。',
+    footerDisclaimer:'本网站为独立游客信息指南项目，与任何政府机构、官方组织或商业运营方均无隶属或官方合作关系。',
     footerSources:'本站景点信息参考并交叉核对自 City Government of Manila、Department of Tourism, Culture and Arts of Manila (DTCAM)、Department of Tourism – Philippines 以及商场官方公开资料；列表不包含付费商业推荐。',
     footerImages:'图片产权：本站展示图片版权均归原摄影者所有。Timothy Albano / Wikimedia Commons（CC BY 3.0）及 SwarmCheng / Wikimedia Commons（CC BY-SA 4.0）；本地副本仅为网页加载进行尺寸压缩。',
     copyright:'© 2026 168 Shopping Mall Visitor Guide。本站原创指南内容保留所有权利。'
